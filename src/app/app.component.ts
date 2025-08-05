@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { HeroeComponent } from './heroes/heroe/heroe.component';
+import { ListadoComponent } from './heroes/listado/listado.component';
+import { HeroeModule } from './heroes/heroe.module';
+import { contadorModule } from './contador/contador.module';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  templateUrl: 'app.component.html',
+  imports: [HeroeModule, contadorModule],
 })
-export class AppComponent {
-  title = 'bases';
-}
+export class AppComponent {}
